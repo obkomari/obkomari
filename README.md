@@ -3,7 +3,7 @@
 - 👀 I’m interested in android dev
 - 🌱 I'm a life long learner
 - 💞️ I’m looking to collaborate on kotlin projects
-- 📫 You can  reach me through twitter (X) & LinkedIn @OmariKitula
+
 
 
 
