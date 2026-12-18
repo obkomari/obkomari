@@ -2,7 +2,7 @@
 - 👋 Hi, I’m OMARI KITULA
 - 👀 I’m interested in android dev
 - 🌱 I'm a life long learner
-- 💞️ I’m looking to collaborate on kotlin projects
+- 💞️ I’m looking to collaborate on different projects
 
 
 
