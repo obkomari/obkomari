@@ -85,8 +85,7 @@ My approach combines technical experimentation, product thinking, and an entrepr
 I'm open to connecting with developers, founders, technology professionals, and entrepreneurs interested in software development, fintech, digital products, and meaningful collaborations.
 
 - **GitHub:** [@obkomari](https://github.com/obkomari)
-- **ChiwawaHost:** [chiwawahost.com](https://chiwawahost.com)
-- **Foodova:** [foodova.com](https://foodova.com)
+
 
 ---
 
