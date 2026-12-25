@@ -37,11 +37,12 @@ I enjoy turning ideas into working products, experimenting with new technologies
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 
-### Databases & Development Tools
+### Databases & Version Control
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Apache Subversion](https://img.shields.io/badge/Apache%20Subversion-809CC9?style=flat-square&logo=subversion&logoColor=white)
 
 ## 💡 Areas of Interest
 
@@ -84,10 +85,8 @@ My approach combines technical experimentation, product thinking, and an entrepr
 I'm open to connecting with developers, founders, technology professionals, and entrepreneurs interested in software development, fintech, digital products, and meaningful collaborations.
 
 - **GitHub:** [@obkomari](https://github.com/obkomari)
-- **ChiwawaPay** 
 - **ChiwawaHost:** [chiwawahost.com](https://chiwawahost.com)
 - **Foodova:** [foodova.com](https://foodova.com)
 
 ---
 
-*Build useful things. Keep learning. Improve with every iteration.*
